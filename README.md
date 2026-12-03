@@ -44,11 +44,11 @@ student and I also love Physics, and want to learn more about how the Universe w
 
 ### ⭐ Recent Stars
 <!-- recent-stars:start -->
+- [ryuzcorp/cello](https://github.com/ryuzcorp/cello) - Run stateful JavaScript on your own machines, with Workers-compatible APIs and state in a bucket you own.
+- [zed-industries/celld](https://github.com/zed-industries/celld) - self-hosted, distributed Durable Objects
+- [libracoder/kiri](https://github.com/libracoder/kiri) - A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative
 - [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md) - Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed.
 - [jdx/mr-boxington](https://github.com/jdx/mr-boxington) - 
-- [tgeorgiadis/quiver-launcher](https://github.com/tgeorgiadis/quiver-launcher) - A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.
-- [denoland/celld](https://github.com/denoland/celld) - self-hosted, distributed Durable Objects
-- [Openpanel-dev/openpanel](https://github.com/Openpanel-dev/openpanel) - OpenPanel is an open-source web and product analytics platform, an open-source alternative to Mixpanel with optional self-hosting.
 <!-- recent-stars:end -->
 
 ### 💖 Recent followers
