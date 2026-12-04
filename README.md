@@ -46,7 +46,7 @@ student and I also love Physics, and want to learn more about how the Universe w
 <!-- recent-stars:start -->
 - [ryuzcorp/cello](https://github.com/ryuzcorp/cello) - Run stateful JavaScript on your own machines, with Workers-compatible APIs and state in a bucket you own.
 - [zed-industries/celld](https://github.com/zed-industries/celld) - self-hosted, distributed Durable Objects
-- [libracoder/kiri](https://github.com/libracoder/kiri) - A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative
+- [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.
 - [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md) - Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed.
 - [jdx/mr-boxington](https://github.com/jdx/mr-boxington) - 
 <!-- recent-stars:end -->
