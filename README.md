@@ -44,11 +44,11 @@ student and I also love Physics, and want to learn more about how the Universe w
 
 ### ⭐ Recent Stars
 <!-- recent-stars:start -->
-- [ryuzcorp/cello](https://github.com/ryuzcorp/cello) - Run stateful JavaScript on your own machines, with Workers-compatible APIs and state in a bucket you own.
-- [zed-industries/celld](https://github.com/zed-industries/celld) - self-hosted, distributed Durable Objects
-- [libracoder/kiri](https://github.com/libracoder/kiri) - Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.
-- [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md) - Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed.
-- [jdx/mr-boxington](https://github.com/jdx/mr-boxington) - 
+- [bol-van/zapret2](https://github.com/bol-van/zapret2) - anti-dpi software
+- [gabehf/Koito](https://github.com/gabehf/Koito) - Koito is a modern, themeable scrobbler that you can use with any program that scrobbles to a custom ListenBrainz URL
+- [SChernykh/p2pool](https://github.com/SChernykh/p2pool) - Decentralized pool for Monero mining
+- [Pumpkin-MC/Pumpkin](https://github.com/Pumpkin-MC/Pumpkin) - Empowering everyone to host fast and efficient Minecraft servers
+- [jhaals/yopass](https://github.com/jhaals/yopass) - Secure sharing of secrets, passwords and files 
 <!-- recent-stars:end -->
 
 ### 💖 Recent followers
