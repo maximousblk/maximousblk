@@ -12,6 +12,7 @@ student and I also love Physics, and want to learn more about how the Universe w
 
 ### 👷 Check out what I'm currently working on
 <!-- recent-public-activity:start -->
+- [aftershootco/ort](https://github.com/aftershootco/ort) - Fast ML inference & training for ONNX models in Rust
 - [maximousblk/nyx](https://github.com/maximousblk/nyx) - 
 <!-- recent-public-activity:end -->
 
@@ -44,11 +45,11 @@ student and I also love Physics, and want to learn more about how the Universe w
 
 ### ⭐ Recent Stars
 <!-- recent-stars:start -->
+- [tiagozip/cap](https://github.com/tiagozip/cap) - The open-source, privacy-friendly CAPTCHA you host yourself. Bots and AI agents out, people in.
+- [mbillow/localthings](https://github.com/mbillow/localthings) - Control your Samsung appliances from Home Assistant over your home network, with no cloud account.
+- [Mesh-LLM/mesh-llm](https://github.com/Mesh-LLM/mesh-llm) - Distributed AI/LLM for the people. Share compute privately or publicly to power your agents and chat.
+- [ergohaven/entropy](https://github.com/ergohaven/entropy) - Modern app for Vial-QMK, RMK devices: https://entropy.tools
 - [cloudbase/garm](https://github.com/cloudbase/garm) - Multi-cloud, auto-scaling manager for GitHub Actions & Gitea self-hosted runners with pluggable providers
-- [bol-van/zapret2](https://github.com/bol-van/zapret2) - anti-dpi software
-- [gabehf/Koito](https://github.com/gabehf/Koito) - Koito is a modern, themeable scrobbler that you can use with any program that scrobbles to a custom ListenBrainz URL
-- [SChernykh/p2pool](https://github.com/SChernykh/p2pool) - Decentralized pool for Monero mining
-- [Pumpkin-MC/Pumpkin](https://github.com/Pumpkin-MC/Pumpkin) - Empowering everyone to host fast and efficient Minecraft servers
 <!-- recent-stars:end -->
 
 ### 💖 Recent followers
