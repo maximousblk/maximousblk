@@ -27,7 +27,7 @@ student and I also love Physics, and want to learn more about how the Universe w
 
 ### 🔨 My recent Pull Requests
 <!-- recent-pull-requests:start -->
-- [Support QNN provider libraries through the existing wrapper](https://github.com/aftershootco/ort/pull/1) on [aftershootco/ort](https://github.com/aftershootco/ort)
+- [Support QNN provider libraries and the compile API through the existing wrapper](https://github.com/aftershootco/ort/pull/1) on [aftershootco/ort](https://github.com/aftershootco/ort)
 - [Change access token input type to password](https://github.com/abinthomasonline/repo2txt/pull/28) on [abinthomasonline/repo2txt](https://github.com/abinthomasonline/repo2txt)
 - [Replace `@setCold` with `@branchHint`](https://github.com/judofyr/spice/pull/13) on [judofyr/spice](https://github.com/judofyr/spice)
 - [ci(napi): revert to using `ubuntu-20.04` for linux builds](https://github.com/three-em/3em/pull/227) on [three-em/3em](https://github.com/three-em/3em)
