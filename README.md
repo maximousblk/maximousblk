@@ -12,9 +12,9 @@ student and I also love Physics, and want to learn more about how the Universe w
 
 ### 👷 Check out what I'm currently working on
 <!-- recent-public-activity:start -->
+- [aftershootco/ort](https://github.com/aftershootco/ort) - Fast ML inference & training for ONNX models in Rust
 - [aftershootco/swag](https://github.com/aftershootco/swag) - Automatically generate RESTful API documentation with Swagger 2.0 for Go.
 - [maximousblk/nyx](https://github.com/maximousblk/nyx) - 
-- [aftershootco/ort](https://github.com/aftershootco/ort) - Fast ML inference & training for ONNX models in Rust
 <!-- recent-public-activity:end -->
 
 ### 🌱 My latest projects
