@@ -37,8 +37,8 @@ student and I also love Physics, and want to learn more about how the Universe w
 
 ### 🔭 Latest releases I've contributed to
 <!-- recent-releases:start -->
-- [maximousblk/mochi](https://github.com/maximousblk/mochi) [`canary`](https://github.com/maximousblk/mochi/releases/tag/canary) - Mochi: native desktop app for Tailcat hosts
 - [maximousblk/callow](https://github.com/maximousblk/callow) [`1.1.0`](https://github.com/maximousblk/callow/releases/tag/1.1.0) - Dead simple brute force tool for website login forms
+- [maximousblk/mochi](https://github.com/maximousblk/mochi) [`canary`](https://github.com/maximousblk/mochi/releases/tag/canary) - Mochi: native desktop app for Tailcat hosts
 - [maximousblk/chart](https://github.com/maximousblk/chart) [`1.1`](https://github.com/maximousblk/chart/releases/tag/1.1) - Console ASCII line charts with no dependencies
 - [maximousblk/mill](https://github.com/maximousblk/mill) [`zed-industries/zed/8201f3d`](https://github.com/maximousblk/mill/releases/tag/zed-industries/zed/8201f3d) - Set of GitHub Actions for me to build my favorite projects.
 - [maximousblk/ghtop](https://github.com/maximousblk/ghtop) [`1.0.0`](https://github.com/maximousblk/ghtop/releases/tag/1.0.0) - See what's happening on GitHub in real time
@@ -46,11 +46,11 @@ student and I also love Physics, and want to learn more about how the Universe w
 
 ### ⭐ Recent Stars
 <!-- recent-stars:start -->
+- [shrimpdev-win/tailnet-desk](https://github.com/shrimpdev-win/tailnet-desk) - Remote desktop for Windows PCs on the same Tailscale tailnet — multi-monitor split & detach, TLS 1.3 TOFU, file transfers, and UAC service control.
 - [HuhDept/WinRust](https://github.com/HuhDept/WinRust) - Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.
 - [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui) - Native desktop apps in Rust, rendered on the CPU.
 - [sonorahq/sonora](https://github.com/sonorahq/sonora) - A native, familiar music streaming client
 - [tobi/disktree](https://github.com/tobi/disktree) - A treemap for finding and removing what fills your disk, for Omarchy. Rust + GPUI.
-- [tiagozip/cap](https://github.com/tiagozip/cap) - the open-source, privacy-friendly CAPTCHA you host yourself. bots and AI agents out, people in.
 <!-- recent-stars:end -->
 
 ### 💖 Recent followers
