@@ -46,11 +46,11 @@ student and I also love Physics, and want to learn more about how the Universe w
 
 ### ⭐ Recent Stars
 <!-- recent-stars:start -->
+- [boracomet/goatbase](https://github.com/boracomet/goatbase) - 1:1 Supabase clone written in Go. High performance, one program, PostgreSQL plus SQLite support.
 - [shrimpdev-win/tailnet-desk](https://github.com/shrimpdev-win/tailnet-desk) - Remote desktop for Windows PCs on the same Tailscale tailnet — multi-monitor split & detach, TLS 1.3 TOFU, file transfers, and UAC service control.
 - [HuhDept/WinRust](https://github.com/HuhDept/WinRust) - Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.
 - [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui) - Native desktop apps in Rust, rendered on the CPU.
 - [sonorahq/sonora](https://github.com/sonorahq/sonora) - A native, familiar music streaming client
-- [tobi/disktree](https://github.com/tobi/disktree) - A treemap for finding and removing what fills your disk, for Omarchy. Rust + GPUI.
 <!-- recent-stars:end -->
 
 ### 💖 Recent followers
